@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">Spider-Man inspired developer banner</title>
+<desc id="desc">Minimal monochrome line-art spider mask and web beside the phrase Building the web, one commit at a time.</desc>
+<rect width="1200" height="480" fill="#0d1117"/>
+<g fill="none" stroke="#f4f4f5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- cropped web strands -->
+  <g stroke-width="5" opacity=".95">
+    <path d="M0 0L215 480M0 95L170 480M0 205L120 480M0 0L0 480M0 0L265 0M0 115L200 115M0 230L145 230"/>
+    <path d="M0 0Q95 35 215 0M0 95Q92 130 170 115M0 205Q70 250 120 230"/>
+    <path d="M1200 480L1045 0M1200 365L1085 0M1200 250L1135 0M1200 480L1200 0M935 480L1200 480M1020 365L1200 365"/>
+    <path d="M1045 0Q1090 95 1200 115M1085 0Q1120 130 1200 230"/>
+  </g>
+  <!-- spider mask, clean original line illustration -->
+  <g transform="translate(215 65)" stroke-width="7">
+    <path d="M160 10C82 10 30 80 34 175C38 270 89 330 160 365C231 330 282 270 286 175C290 80 238 10 160 10Z"/>
+    <path d="M160 12L160 365M39 133L281 133M47 220L273 220M82 45L238 320M238 45L82 320" opacity=".72" stroke-width="3"/>
+    <path d="M55 150C80 110 120 105 143 155C130 202 95 226 61 207C49 190 48 169 55 150Z" fill="#f4f4f5"/>
+    <path d="M265 150C240 110 200 105 177 155C190 202 225 226 259 207C271 190 272 169 265 150Z" fill="#f4f4f5"/>
+    <path d="M80 155Q105 128 126 163M240 155Q215 128 194 163" stroke="#0d1117" stroke-width="4"/>
+    <path d="M160 18L160 88M100 30L133 105M220 30L187 105M42 175L95 175M278 175L225 175M75 270L128 225M245 270L192 225" stroke-width="3" opacity=".7"/>
+  </g>
+  <!-- subtle small web accent -->
+  <g transform="translate(540 365)" stroke-width="2.5" opacity=".8">
+    <path d="M0 0L50 50M0 0L-50 50M0 0V75M0 0L75 0M0 0L-75 0"/>
+    <path d="M-34 0Q-30 22 0 34Q30 22 34 0M-24 24Q-20 40 0 50Q20 40 24 24"/>
+  </g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f4f4f5">
+  <text x="590" y="145" font-size="22" letter-spacing="6" opacity=".72">MOHAMED MOSTAFA</text>
+  <text x="585" y="235" font-size="66" font-weight="700" letter-spacing="-2">Building the web,</text>
+  <text x="585" y="315" font-size="66" font-weight="700" letter-spacing="-2">one commit at a time.</text>
+  <path d="M590 352H1090" stroke="#f4f4f5" stroke-width="2" opacity=".55"/>
+  <text x="590" y="395" font-size="21" letter-spacing="2" opacity=".75">COMPUTER &amp; SYSTEMS ENGINEERING STUDENT</text>
+  <text x="590" y="435" font-size="15" letter-spacing="4" opacity=".45">STAY CURIOUS. KEEP BUILDING.</text>
+</g>
+</svg>
