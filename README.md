@@ -1,45 +1,49 @@
-<div align="center">
+<div align="center"><pre>
+<span style="color:#E62429">
+       .----.
+      / .--. \
+     | |    | |
+     | | /\ | |
+     | | \/ | |
+      \ '--' /
+       '----'
+      /| /\ |\
+     /_|/__\|_\
+       /    \
+      /_/\/\_\
+</span>
+</pre>MOHAMED MOSTAFA
+Computer & Systems Engineering Student
+<pre>
+╔══════════════════════════════════════════════════════════════╗
+║                  FRIENDLY NEIGHBORHOOD × STARK               ║
+║                                                              ║
+║       WITH GREAT POWER COMES GREAT RESPONSIBILITY            ║
+║                    BUILT ONE COMMIT AT A TIME                ║
+╚══════════════════════════════════════════════════════════════╝
+</pre></div><div align="center">⚡ GITHUB SYSTEM STATUS
+<img src="https://github-readme-stats.vercel.app/api?username=m7mdmustafa&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=E62429&icon_color=F5C542&text_color=C9D1D9" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m7mdmustafa&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00A8FF&text_color=C9D1D9" height="165" alt="Top languages" />🔥 CONTRIBUTION STREAK
+<img src="https://streak-stats.demolab.com?user=m7mdmustafa&theme=tokyonight&hide_border=true&background=0D1117&ring=E62429&fire=F5C542&currStreakLabel=00A8FF" alt="GitHub streak" />🕸️ CONTRIBUTION GRAPH
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=m7mdmustafa&bg_color=0D1117&color=C9D1D9&line=E62429&point=F5C542&area=true&hide_border=true" alt="Contribution graph" /></div><div align="center"><pre>
+              _________
+           .-'         '-.
+         .'   .-------.   '.
+        /    /  _____  \    \
+       |    |  / ___ \  |    |
+       |    | | | ◉ | | |    |
+       |    | | |___| | |    |
+       |    |  \_____/  |    |
+        \    '.___ __.'     /
+         '.      | |      .'
+           '-.___|_|___.-'
+                 ||
+              ___||___
+             /   ||   \
+            /____||____\
 
-<img src="YOUR_SPIDERMAN_IMAGE_URL" width="180" align="left">
-
-<img src="YOUR_IRONMAN_IMAGE_URL" width="180" align="right">
-
-<br><br>
-
-# MOHAMED MOSTAFA
-
-### Computer & Systems Engineering Student
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&pause=1000&color=E62429&center=true&vCenter=true&width=500&lines=Engineering+%7C+Technology;Building+Ideas+Into+Reality;Always+Learning+Something+New" />
-
-<br clear="both"/>
-
----
-
-## 📊 GITHUB STATISTICS
-
-<img src="https://github-readme-stats.vercel.app/api?username=m7mdmustafa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m7mdmustafa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%"/>
-
----
-
-## 🔥 CONTRIBUTION STREAK
-
-<img src="https://streak-stats.demolab.com?user=m7mdmustafa&theme=tokyonight&hide_border=true&background=0D1117"/>
-
----
-
-## 🕸️ CONTRIBUTION GRAPH
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=m7mdmustafa&theme=tokyo-night&hide_border=true&bg_color=0D1117"/>
-
----
-
-### ⚡ WITH GREAT POWER COMES GREAT RESPONSIBILITY.
-
-*One commit at a time.*
-
+          ─────── ◈ ───────
+             STAY CURIOUS
+          KEEP BUILDING THINGS
+</pre>🕷️ Friendly neighborhood engineer. ⚡ Stark-level curiosity.
 </div>
